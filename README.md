@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+- 🔭 I’m currently working on stuf  
+- 🌱 I’m currently learning stuf lol
+- 👯 I’m looking to collaborate on stuf 
+- 🤔 I’m looking for help with stuf 
+- 💬 Ask me about stuf 
+- 📫 How to reach me: dM 
+- 😄 Pronouns: stuf 
+- ⚡ Fun fact: stuf 
